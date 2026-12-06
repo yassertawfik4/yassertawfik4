@@ -36,7 +36,7 @@ I'm a frontend-focused full-stack developer from **Egypt** 🇪🇬. I build res
 
 **Backend & Databases**
 <br/>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,laravel,php,rails,cs,dotnet,python,mongodb,supabase&perline=12" alt="Backend skills" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,laravel,php,rails,cs,python,mongodb,supabase&perline=12" alt="Backend skills" />
 
 **Tools & DevOps**
 <br/>
